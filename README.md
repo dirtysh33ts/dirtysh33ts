@@ -13,11 +13,9 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤDNI IF!
 
 
-<p align="center">Homophobic, Transphobic, Xenophobic, etc.
+<p align="center">If you use or support generative AI.
  
  <p align="center">Incest shipper
- 
- <p align="center">Racist, Nazi, Sexist, Discrimination, etc.
  
  <p align="center">Invalidates A Person's Pronouns / Gender / Identity
  
@@ -26,7 +24,7 @@
 
  
  
- <p align="center">Supports, participates, tolerates, or justify any of the above.
+ <p align="center">Supports, participates, or justify any of the above.
 
 <img width="1280" height="70" alt="tumblr_51bd6f7ece792d002d4913dc7d38711c_aca2104e_1280" src="https://github.com/user-attachments/assets/ae1714de-99e1-4ace-b95a-6348545ac172" />
 
@@ -43,7 +41,7 @@ pony town exclusive:
 
 ![image](https://github.com/user-attachments/assets/aa7fe98e-0c46-46f8-a606-2e16bb838796) ![image](https://github.com/user-attachments/assets/ff0a4ef9-a12c-4769-89dc-ef3bdc3d936b) - i rarely use these two but when i use them its probably that i really want to talk to someone 
 
-mostly at Postal, Ninjago, Eddsworld, Supernatural, Dayshift at Freddys and Minecraft Story Mode (mcsm) spots C+H ALWAYS!! (INT!) always welcome I MIGHT REPLY SLOWLY I AM MOSTLY AFK ON PT THESE DAYS!!!
+mostly at Postal, Ninjago, Eddsworld, Marvel/MCU, Supernatural, Dayshift at Freddys and Minecraft Story Mode (mcsm) spots C+H ALWAYS!! (INT!) always welcome I MIGHT REPLY SLOWLY I AM MOSTLY AFK ON PT THESE DAYS!!!
 
 
 ㅤㅤ![83879421-Ls-H](https://github.com/user-attachments/assets/bf0ce4c8-4d59-4cc7-b872-3971595ee9a5)![image](https://64.media.tumblr.com/fb46216676102f5464f2482fd3bc8ca2/eeed19f8eb3446d0-28/s250x400/2448930e42c51791a4dd8c4ac9b0338452a5df3b.gifv)![z4](https://github.com/user-attachments/assets/a00652b1-c458-4d77-b810-c32576ff67c5)![w10](https://github.com/user-attachments/assets/12ce422a-dc0b-4a7d-9de9-0e73c728108e)<img width="150" height="20" alt="2026-04-09-0b06cedb-eb1e-4dff-b020-eda494e293f9" src="https://github.com/user-attachments/assets/ba887142-4597-42fe-a929-e36ba42b3915" />
