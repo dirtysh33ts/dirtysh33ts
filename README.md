@@ -13,7 +13,7 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤDNI IF!
 
 
-<p align="center">If you use or support generative AI.
+<p align="center">You use or support generative AI.
  
  <p align="center">Incest shipper
  
