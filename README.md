@@ -12,7 +12,23 @@
 ![image](https://github.com/user-attachments/assets/ae1714de-99e1-4ace-b95a-6348545ac172)
 
 
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤDNI IF!
 
+
+<p align="center">You use generative AI.
+ 
+ <p align="center">Incest shipper
+ 
+ <p align="center">Invalidates A Person's Pronouns / Gender / Identity
+ 
+ <p align="center">Pedophile, Sexualizes Minors, Jokes About R×pe, Other illegal or immoral tropes etc.
+ 
+
+ 
+ 
+ <p align="center">Supports, participates, or justify any of the above.
+
+![image](https://github.com/user-attachments/assets/ae1714de-99e1-4ace-b95a-6348545ac172)
  
 What my status means!
 
