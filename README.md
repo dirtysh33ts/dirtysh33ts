@@ -7,7 +7,7 @@
 
  ㅤㅤㅤ![postal-postal-dude1-ezgif com-resize](https://github.com/user-attachments/assets/bf5c266d-c2e9-46b0-b0c2-3aaf03c5414b)ㅤ[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=ktyc1wpr13ulwvirduramzgxn&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=a30000&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=ktyc1wpr13ulwvirduramzgxn&redirect=true)![postal2-sign-my-petition](https://github.com/user-attachments/assets/2d3ea5e1-3e4c-4f0e-9708-29b28a6c1704)
 
-[strawpage.](https://dirtysh33ts.straw.page) [atabook.](https://dirtysh33ts.atabook.org) [pronouns.cc.](https://pronouns.cc/@dirtysh33ts) [guns.lol.](https://guns.lol/iregertnothing)
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[strawpage.](https://dirtysh33ts.straw.page)ㅤㅤ [atabook.](https://dirtysh33ts.atabook.org) ㅤㅤ[pronouns.cc.](https://pronouns.cc/@dirtysh33ts) ㅤㅤ[guns.lol.](https://guns.lol/iregertnothing)
 
 ![image](https://github.com/user-attachments/assets/ae1714de-99e1-4ace-b95a-6348545ac172)
 
